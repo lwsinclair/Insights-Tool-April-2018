@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_formats_education",
+  "source_file": "Create data for Insights - Children and youth/FORMATS_new.sas",
+  "source_blob_sha": "45af7cb4f7feb2b973e662a406df6a6cc619fbc9",
+  "source_commit": "29944ffc9da5843e6e07613d59c30dc1ceeb5085",
+  "tier": "real_data",
+  "notes": "Reproduces three PROC FORMAT value formats verbatim from the project's FORMATS_new.sas ($lv8id tertiary qualification, $subsector tertiary subsector, HA_grouped NCEA attainment) and applies them via PUT to a small sample of education codes, then PROC FREQ on the subsector. The $BDD_edu format from the same file (which maps other=. to the missing value) was omitted from this bundle; that construct is tracked separately."
+}

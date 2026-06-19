@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-19T08:29:43.381431Z",
+  "_captured_run_id": "r_019edeffc5097f11931172231e36c0fb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "FORMAT $lv8id defined (20 ranges).",
+    "FORMAT $subsector defined (6 ranges).",
+    "FORMAT HA_grouped defined (18 ranges).",
+    "Wrote quals (5 rows, 6 columns).",
+    "PROC PRINT completed: 5 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

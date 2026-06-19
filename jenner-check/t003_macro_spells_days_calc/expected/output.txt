@@ -1,0 +1,18 @@
+                        Days of each spell falling within calendar 2016 (spells_days_calc macro)                        
+
+snz_uid  startdate    enddate  days  gross_earnings_amt
+      1  01NOV2015  15FEB2016    46                2300
+      2  10MAR2016  20MAY2016    72                4320
+      3  01DEC2016  15FEB2017    31                1395
+      4  01JUL2016  31AUG2016    62                   0
+
+                                        Total in-window days and gross earnings                                         
+
+                                                  The MEANS Procedure
+
+ Variable                        Sum        N
+ --------------------------------------------
+ days                    211.0000000        4
+ gross_earnings_amt     8015.0000000        4
+ --------------------------------------------
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T08:35:34.183193+00:00",
+  "_captured_run_id": "r_019edf024b8d733099b480f6c6d4b60c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote spell_days (4 rows",
+    "PROC PRINT completed: 4 observations printed",
+    "PROC MEANS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

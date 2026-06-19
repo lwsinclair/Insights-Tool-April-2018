@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T08:35:34.198608+00:00",
+  "_captured_run_id": "r_019edf0317557b819f6cb6f7ab41b7b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Multi-output DATA step splits stream into: errors monthly",
+    "Wrote monthly (7 rows",
+    "PROC PRINT completed: 7 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

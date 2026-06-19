@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_macro_spells_days_calc",
+  "source_file": "Create data for Insights - Children and youth/STAND_macro_new.sas",
+  "source_blob_sha": "cd1ab3a9d7000db9bd8e4fe04bba477aad18bbe0",
+  "source_commit": "29944ffc9da5843e6e07613d59c30dc1ceeb5085",
+  "tier": "real_data",
+  "notes": "Reproduces the %spells_days_calc macro verbatim and drives it with a 5-row sample of benefit spells against a fixed 2016 calendar-year window so all four in-window day-counting branches plus the optional gross-earnings accumulation are exercised. Days and gross earnings verified by hand."
+}

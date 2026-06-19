@@ -1,0 +1,28 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $lv8id defined (20 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $subsector defined (6 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT HA_grouped defined (18 ranges).
+NOTE: DATA quals
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote quals (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=quals
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_subsector.spec.json
+NOTE: PROC FREQ statement used.

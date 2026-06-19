@@ -1,0 +1,9 @@
+                        Overlapping days between two spells, by arrangement (overlap_days macro)                        
+
+             scenario         s1         e1         s2         e2  overlap
+spell2_within_spell1   01JAN2016  31DEC2016  01MAR2016  30JUN2016      122
+spell2_finishes_after  01JAN2016  30JUN2016  01MAY2016  31AUG2016       61
+spell1_within_spell2   01MAR2016  30JUN2016  01JAN2016  31DEC2016      122
+spell1_starts_after    01MAY2016  31OCT2016  01JAN2016  30JUN2016       61
+disjoint_spells        01JAN2016  31MAR2016  01OCT2016  31DEC2016        0
+

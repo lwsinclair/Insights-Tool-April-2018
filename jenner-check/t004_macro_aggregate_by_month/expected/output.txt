@@ -1,0 +1,33 @@
+                       Per-month in-window days for each benefit spell (aggregate_by_month macro)                       
+
+snz_uid  year  month  start_window  end_window  days  gross_earnings_amt
+      1  2016      1     01JAN2016   31JAN2016    17                 680
+      1  2016      2     01FEB2016   29FEB2016    29                1160
+      1  2016      3     01MAR2016   31MAR2016    10                 400
+      2  2016      6     01JUN2016   30JUN2016    30                1650
+      2  2016      7     01JUL2016   31JUL2016    31                1705
+      3  2016     11     01NOV2016   30NOV2016    11                 330
+      3  2016     12     01DEC2016   31DEC2016    31                 930
+
+                                Total in-window days and gross earnings per person, 2016                                
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : days
+
+        snz_uid             Sum          N Obs
+        --------------------------------------
+        1            56.0000000              3
+        2            61.0000000              2
+        3            42.0000000              2
+        --------------------------------------
+
+                                         Analysis Variable : gross_earnings_amt
+
+        snz_uid             Sum          N Obs
+        --------------------------------------
+        1          2240.0000000              3
+        2          3355.0000000              2
+        3          1260.0000000              2
+        --------------------------------------
+

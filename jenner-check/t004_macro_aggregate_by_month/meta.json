@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_macro_aggregate_by_month",
+  "source_file": "Create data for Insights - Children and youth/STAND_macro_new.sas",
+  "source_blob_sha": "cd1ab3a9d7000db9bd8e4fe04bba477aad18bbe0",
+  "source_commit": "29944ffc9da5843e6e07613d59c30dc1ceeb5085",
+  "tier": "real_data",
+  "notes": "Reproduces both %aggregate_by_month and the %spells_days_calc it calls, verbatim. Drives them over 2016 with a 3-row sample of benefit spells, producing per-month in-window day counts and gross earnings (INTNX month windows, leap-year February correctly 29 days, spell spilling into 2017 truncated). PROC MEANS aggregates per person."
+}
